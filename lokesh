@@ -1,0 +1,56 @@
+create database voting_Management;
+use voting_Management;
+
+create table election_details (eid int,ename varchar(100),etype varchar(50),edate date);
+
+
+insert into election_details (eid, ename, etype, edate)
+values
+(1, 'general election', 'general', '2025-10-15'),
+(2, 'local body election', 'local', '2025-12-01'),
+(3, 'by-election', 'by-election', '2025-08-20'),
+(4, 'panchayat election', 'local', '2026-03-25'),
+(5, 'assembly election', 'state', '2026-06-10');
+
+select * from election_details;
+
+create table Parties_Details
+(sn_no int,Parties_name varchar(100),Symbol varchar(50),Founded_year int,Founder_name varchar(100));
+
+show tables;
+select * from Parties_details;
+insert into Parties_details(sn_no,Parties_name,Symbol,Founded_year,Founder_name)
+values
+(1,'Cyber Party','Lock',2022,'Cracker'),
+(1,'Civil Party','Home',2010,'Guru'),
+(1,'Mech Party','Bike',2012,'Ratna'),
+(1,'Ai&ds Party','Robo',2020,'Sri'),
+(1,'Ece Party','Light',2009,'Tony');
+
+CREATE TABLE Voterss_details(sn_no INT,Id INT,Name VARCHAR(100),age INT,address VARCHAR(100),Pincode INT,Mobile_no BIGINT);
+
+INSERT INTO Voterss_details(sn_no, Id, Name, age, address, Pincode, Mobile_no)
+VALUES
+(1,1001,'sandy',25,'Namakkal',934798,8006755367),
+(2,1002,'lucky',23,'Chennai',434675,9997553678),
+(3,1003,'sentry',22,'Coimbatore',834378,7667553645),
+(4,1004,'salman',20,'Madurai',835478,8767553679),
+(5,1005,'khan',29,'Thanjavur',934008,7788553699),
+(6,1006,'bucky',28,'Dindigul',234600,8867553667),
+(7,1007,'kalki',19,'Thoothukudi',200678,9867553698);
+
+select * from  Voterss_details;
+
+create table location_ward (ward_no int,area_name varchar(100),district_name varchar(100),pincode int);
+
+insert into location_ward (ward_no, area_name, district_name, pincode)
+values
+(1, 'anna nagar', 'chennai', 600040),
+(2, 'peelamedu', 'coimbatore', 641004),
+(3, 'kk nagar', 'madurai', 625020),
+(4, 'srirangam', 'tiruchirappalli', 620006),
+(5, 'gugai', 'salem', 636006),
+(6, 'erode east', 'erode', 638001),
+(7, 'vallam', 'thanjavur', 613403);
+
+select * from location_ward;
